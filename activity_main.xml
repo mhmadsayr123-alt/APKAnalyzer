@@ -1,0 +1,13 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btnSelect"
+        android:text="اختيار ملف APK" />
+
+    <TextView
+        android:id="@+id/result"
+        android:text="النتيجة ستظهر هنا"
+        android:paddingTop="16dp"/>
+</LinearLayout>
